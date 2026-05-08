@@ -1,3 +1,40 @@
+# Yongping Road Community Personnel Management Dataset
+
+## Data Source
+
+This dataset was exported from the backend database of the smart community management platform of Yongping Road Community, Zhengdong New District, Zhengzhou City. The export time is April 28, 2026. The data covers community basic information, resident archives, access control entry/exit records, and visitor registration modules.
+
+## Data Time Range
+
+January 1, 2026 – April 28, 2026 (approximately 4 months)
+
+## Data Tables Description
+
+### Basic Information Tables
+
+| File Name | Table Name | Description | Record Count |
+|---|---|---|---|
+| `community.csv` | Community Info | Community basic archive | 1 |
+| `building.csv` | Building Info | Building-community association | 8 |
+| `unit.csv` | Unit Info | Unit-building association | 20 |
+| `room.csv` | Housing Info | Housing-unit association | 877 |
+
+### Business Data Tables
+
+| File Name | Table Name | Description | Record Count |
+|---|---|---|---|
+| `resident.csv` | Resident Info | Community resident archive (with profile tags) | ~2,200 |
+| `access_control.csv` | Access Control Devices | Community turnstile gate information | 12 |
+| `access_record.csv` | Access Records | Resident entry/exit gate logs | ~450,000 |
+| `visitor.csv` | Visitor Registration | Visitor records | ~800 |
+
+### Data Relationships
+
+```
+community (1) ──< building (N) ──< unit (N) ──< room (N) ──< resident (N)
+community (1) ──< access_control (N) ──< access_record (N) >── resident (N)
+community (1) ──< visitor (N)
+```
 
 ## Field Descriptions
 
