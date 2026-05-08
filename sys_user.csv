@@ -1,0 +1,3 @@
+﻿id,username,password_hash,role,community_id,is_deleted,created_at,updated_at
+1,admin,$2b$12$LJ3m4ys3Lg8xHwBOsKPqEe0qGHyPZ5.nFAK7vWZ4M.1bXqZzYxKTe,platform_admin,,0,2026-01-01 00:00:00,2026-01-01 00:00:00
+2,yongping,$2b$12$LJ3m4ys3Lg8xHwBOsKPqEe0qGHyPZ5.nFAK7vWZ4M.1bXqZzYxKTe,community_admin,1,0,2026-01-01 00:00:00,2026-01-01 00:00:00
